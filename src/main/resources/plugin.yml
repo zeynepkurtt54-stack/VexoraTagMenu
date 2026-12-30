@@ -1,0 +1,13 @@
+name: VexoraTagMenu
+version: 1.0.0
+main: com.vexora.tagmenu.VexoraTagMenuPlugin
+api-version: "1.21"
+commands:
+  tagmenu:
+    description: Oyuncu tag atama menusunu acar
+    permission: vexora.tagmenu
+    usage: /tagmenu
+permissions:
+  vexora.tagmenu:
+    default: op
+    
